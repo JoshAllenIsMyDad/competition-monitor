@@ -1,16 +1,68 @@
 # Mathematical Modelling Competition Monitor
 
-Generated: 2026-11-16T15:30:50.656626+08:00 (Asia/Hong_Kong)
+Generated: 2026-11-23T16:28:54.377354+08:00 (Asia/Hong_Kong)
 
 **Mode: LIVE — guarded official sources and discovery leads.** Dates and eligibility require current official confirmation before payment or registration.
 
-21 opportunities / leads; 0 new opportunities / leads; 0 changed records; 0 actionable deadlines within 30 days.
+24 opportunities / leads; 3 new opportunities / leads; 0 changed records; 0 actionable deadlines within 30 days.
 
 Scores measure interest fit, not organizer quality or confirmed eligibility. Missing information remains unknown.
 
 ## A. Newly discovered opportunities
 
-None identified in this run.
+### [2026高教社杯全国大学生数学建模竞赛联合赛区评奖结果](<https://www.mcm.edu.cn/html_cn/node/0c77dc3f9ff67306ccaf9ff14e65c9bc.html>) — 35/100
+
+Organizer unverified · Discovery lead · unknown · manual_verification
+
+Discovery lead; official organizer, dates and eligibility require review.
+
+**Why it fits:** Keyword match; mathematical depth and HKUST access need verification.
+
+**Eligibility / team:** Unverified / Unknown. Format: unknown.
+
+**Registration deadline:** Unknown; not inferred (time zone unknown); **Hong Kong:** Unknown. 
+
+**Competition dates:** Unknown. **Fees:** Unknown. **Prizes:** Unknown.
+
+[Official evidence](<https://www.mcm.edu.cn/html_cn/node/0c77dc3f9ff67306ccaf9ff14e65c9bc.html>) · Registration · Last verified: Never · unverified
+
+
+
+### [2026高教社杯全国大学生数学建模竞赛获奖名单](<https://www.mcm.edu.cn/html_cn/node/0678faa184c4090234e8e52e769b3358.html>) — 35/100
+
+Organizer unverified · Discovery lead · unknown · manual_verification
+
+Discovery lead; official organizer, dates and eligibility require review.
+
+**Why it fits:** Keyword match; mathematical depth and HKUST access need verification.
+
+**Eligibility / team:** Unverified / Unknown. Format: unknown.
+
+**Registration deadline:** Unknown; not inferred (time zone unknown); **Hong Kong:** Unknown. 
+
+**Competition dates:** Unknown. **Fees:** Unknown. **Prizes:** Unknown.
+
+[Official evidence](<https://www.mcm.edu.cn/html_cn/node/0678faa184c4090234e8e52e769b3358.html>) · Registration · Last verified: Never · unverified
+
+
+
+### [全国大学生数学建模竞赛优秀指导教师和优秀组织工作者（2026年35周年）](<https://www.mcm.edu.cn/html_cn/node/c7e4ed32f43e4514fe4078435b5f8efe.html>) — 35/100
+
+Organizer unverified · Discovery lead · unknown · manual_verification
+
+Discovery lead; official organizer, dates and eligibility require review.
+
+**Why it fits:** Keyword match; mathematical depth and HKUST access need verification.
+
+**Eligibility / team:** Unverified / Unknown. Format: unknown.
+
+**Registration deadline:** Unknown; not inferred (time zone unknown); **Hong Kong:** Unknown. 
+
+**Competition dates:** Unknown. **Fees:** Unknown. **Prizes:** Unknown.
+
+[Official evidence](<https://www.mcm.edu.cn/html_cn/node/c7e4ed32f43e4514fe4078435b5f8efe.html>) · Registration · Last verified: Never · unverified
+
+
 
 ## B. Currently open competitions
 
@@ -28,7 +80,7 @@ International team challenge producing a mathematical analysis of an open real-w
 
 **Competition dates:** 28 January 2027 17:00 EST – 1 February 2027 20:00 EST. **Fees:** USD 100/team. **Prizes:** Certificates; scholarship awards subject to current rules.
 
-[Official evidence](<https://www.contest.comap.org/undergraduate/contests/mcm/instructions.html>) · [Registration](<https://www.contest.comap.org/undergraduate/contests/mcm/>) · Last verified: 2026-11-16T07:30:50.656626+00:00 · verified
+[Official evidence](<https://www.contest.comap.org/undergraduate/contests/mcm/instructions.html>) · [Registration](<https://www.contest.comap.org/undergraduate/contests/mcm/>) · Last verified: 2026-11-23T08:28:54.377354+00:00 · verified
 
 Research baseline checked against official rules and registration homepage on 30 October 2026. Live scans guard evidence and page changes.
 
@@ -110,7 +162,7 @@ International modelling contest with continuous, discrete and interdisciplinary 
 
 **Competition dates:** 15–19 October 2026; source prints CET. **Fees:** EUR 80/team. **Prizes:** Certificates and distinctions; consult current awards page.
 
-[Official evidence](<https://www.euromcm.org/instructions>) · [Registration](<https://www.euromcm.org/>) · Last verified: 2026-11-16T07:30:50.656626+00:00 · verified
+[Official evidence](<https://www.euromcm.org/instructions>) · [Registration](<https://www.euromcm.org/>) · Last verified: 2026-11-23T08:28:54.377354+00:00 · verified
 
 2026 has closed. Watch for a separately announced next edition; no 2027 date inferred. Conversion preserves literal CET, not Europe/Paris summer time.
 
@@ -258,6 +310,24 @@ Discovery lead; official organizer, dates and eligibility require review.
 
 
 
+### [2026高教社杯全国大学生数学建模竞赛联合赛区评奖结果](<https://www.mcm.edu.cn/html_cn/node/0c77dc3f9ff67306ccaf9ff14e65c9bc.html>) — 35/100
+
+Organizer unverified · Discovery lead · unknown · manual_verification
+
+Discovery lead; official organizer, dates and eligibility require review.
+
+**Why it fits:** Keyword match; mathematical depth and HKUST access need verification.
+
+**Eligibility / team:** Unverified / Unknown. Format: unknown.
+
+**Registration deadline:** Unknown; not inferred (time zone unknown); **Hong Kong:** Unknown. 
+
+**Competition dates:** Unknown. **Fees:** Unknown. **Prizes:** Unknown.
+
+[Official evidence](<https://www.mcm.edu.cn/html_cn/node/0c77dc3f9ff67306ccaf9ff14e65c9bc.html>) · Registration · Last verified: Never · unverified
+
+
+
 ### [2026高教社杯全国大学生数学建模竞赛联合赛区评奖结果（初稿）](<https://www.mcm.edu.cn/html_cn/node/35bbc5972d6c9da336b915d53e384c0d.html>) — 35/100
 
 Organizer unverified · Discovery lead · unknown · manual_verification
@@ -273,6 +343,24 @@ Discovery lead; official organizer, dates and eligibility require review.
 **Competition dates:** Unknown. **Fees:** Unknown. **Prizes:** Unknown.
 
 [Official evidence](<https://www.mcm.edu.cn/html_cn/node/35bbc5972d6c9da336b915d53e384c0d.html>) · Registration · Last verified: Never · unverified
+
+
+
+### [2026高教社杯全国大学生数学建模竞赛获奖名单](<https://www.mcm.edu.cn/html_cn/node/0678faa184c4090234e8e52e769b3358.html>) — 35/100
+
+Organizer unverified · Discovery lead · unknown · manual_verification
+
+Discovery lead; official organizer, dates and eligibility require review.
+
+**Why it fits:** Keyword match; mathematical depth and HKUST access need verification.
+
+**Eligibility / team:** Unverified / Unknown. Format: unknown.
+
+**Registration deadline:** Unknown; not inferred (time zone unknown); **Hong Kong:** Unknown. 
+
+**Competition dates:** Unknown. **Fees:** Unknown. **Prizes:** Unknown.
+
+[Official evidence](<https://www.mcm.edu.cn/html_cn/node/0678faa184c4090234e8e52e769b3358.html>) · Registration · Last verified: Never · unverified
 
 
 
@@ -363,6 +451,24 @@ Discovery lead; official organizer, dates and eligibility require review.
 **Competition dates:** Unknown. **Fees:** Unknown. **Prizes:** Unknown.
 
 [Official evidence](<https://www.mcm.edu.cn/html_cn/node/fef94648f2836ab6cc81586f4c38512b.html>) · Registration · Last verified: Never · unverified
+
+
+
+### [全国大学生数学建模竞赛优秀指导教师和优秀组织工作者（2026年35周年）](<https://www.mcm.edu.cn/html_cn/node/c7e4ed32f43e4514fe4078435b5f8efe.html>) — 35/100
+
+Organizer unverified · Discovery lead · unknown · manual_verification
+
+Discovery lead; official organizer, dates and eligibility require review.
+
+**Why it fits:** Keyword match; mathematical depth and HKUST access need verification.
+
+**Eligibility / team:** Unverified / Unknown. Format: unknown.
+
+**Registration deadline:** Unknown; not inferred (time zone unknown); **Hong Kong:** Unknown. 
+
+**Competition dates:** Unknown. **Fees:** Unknown. **Prizes:** Unknown.
+
+[Official evidence](<https://www.mcm.edu.cn/html_cn/node/c7e4ed32f43e4514fe4078435b5f8efe.html>) · Registration · Last verified: Never · unverified
 
 
 

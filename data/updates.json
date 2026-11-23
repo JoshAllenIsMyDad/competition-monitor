@@ -50,9 +50,21 @@
       "source_errors": 3,
       "offline": false,
       "report_sha256": "ab9c8ed7ff0ac2f8bf8744e46c0f32286f8e9528201e8aef3a08a020d86e1c58"
+    },
+    {
+      "id": "45138935791",
+      "completed_at": "2026-11-23T08:28:54.377354+00:00",
+      "kind": "weekly",
+      "new": 3,
+      "updated": 0,
+      "upcoming": 0,
+      "high_relevance": [],
+      "source_errors": 3,
+      "offline": false,
+      "report_sha256": "28159440f0f86d3f649313fd4625d4f8842fd9fe25d9feaedc4496104e2c26ef"
     }
   ],
-  "generated_at": "2026-11-16T07:30:50.656626+00:00",
+  "generated_at": "2026-11-23T08:28:54.377354+00:00",
   "offline": false,
   "competitions": [
     {
@@ -63,7 +75,7 @@
       "actionable": true,
       "relevance_score": 100,
       "verification": "verified",
-      "last_verified": "2026-11-16T07:30:50.656626+00:00"
+      "last_verified": "2026-11-23T08:28:54.377354+00:00"
     },
     {
       "id": "euromcm",
@@ -73,7 +85,7 @@
       "actionable": false,
       "relevance_score": 85,
       "verification": "verified",
-      "last_verified": "2026-11-16T07:30:50.656626+00:00"
+      "last_verified": "2026-11-23T08:28:54.377354+00:00"
     },
     {
       "id": "cumcm",
@@ -258,6 +270,36 @@
     {
       "id": "d58f6b6076036ec9",
       "name": "2027年全国大学生数学建模竞赛征题通知暨命题研讨会预通知",
+      "deadline": null,
+      "deadline_hkt": "",
+      "actionable": false,
+      "relevance_score": 35,
+      "verification": "unverified",
+      "last_verified": null
+    },
+    {
+      "id": "59322755ef1badff",
+      "name": "2026高教社杯全国大学生数学建模竞赛获奖名单",
+      "deadline": null,
+      "deadline_hkt": "",
+      "actionable": false,
+      "relevance_score": 35,
+      "verification": "unverified",
+      "last_verified": null
+    },
+    {
+      "id": "477acd55ae908609",
+      "name": "2026高教社杯全国大学生数学建模竞赛联合赛区评奖结果",
+      "deadline": null,
+      "deadline_hkt": "",
+      "actionable": false,
+      "relevance_score": 35,
+      "verification": "unverified",
+      "last_verified": null
+    },
+    {
+      "id": "4935f83a6f346cb1",
+      "name": "全国大学生数学建模竞赛优秀指导教师和优秀组织工作者（2026年35周年）",
       "deadline": null,
       "deadline_hkt": "",
       "actionable": false,
